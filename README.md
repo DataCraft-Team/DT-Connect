@@ -13,19 +13,19 @@
 
 <p align="center"><b>اپ رسمی دیتاکرفت</b> برای ویندوز، اندروید، مک، لینوکس و مرورگرها<br>فقط با لینک اشتراک‌تان وارد شوید و با یک لمس به سریع‌ترین سرور وصل شوید.</p>
 
-## ⬇️ دانلود — نسخه‌ی 2.1.0
+## ⬇️ دانلود — نسخه‌ی 2.2.0
 
 | سیستم | دانلود | برای چه کسی |
 | --- | --- | --- |
-| 🪟 **ویندوز ۱۱ و ۱۰** (نسخه‌ی ۱۸۰۹ به بعد، ۶۴ بیتی) | [**DT-Connect-Setup.exe**](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.1.0/DT-Connect-Setup-2.1.0.exe) | همه‌ی کامپیوترهای ویندوزی |
-| 🤖 **اندروید ۵ به بالا** | [**DT-Connect.apk**](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.1.0/DT-Connect-2.1.0-android-universal.apk) | همه‌ی گوشی‌ها و تبلت‌های اندرویدی (یک فایل برای همه) |
-| 🍎 **مک** با تراشه‌ی Apple (M1 و جدیدتر) | [**mac-arm64.pkg**](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.1.0/DT-Connect-2.1.0-mac-arm64.pkg) | macOS 13 به بالا |
-| 🍎 **مک** اینتل | [mac-x64.pkg](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.1.0/DT-Connect-2.1.0-mac-x64.pkg) | macOS 13 به بالا |
+| 🪟 **ویندوز ۱۱ و ۱۰** (نسخه‌ی ۱۸۰۹ به بعد، ۶۴ بیتی) | [**DT-Connect-Setup.exe**](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.2.0/DT-Connect-Setup-2.2.0.exe) | همه‌ی کامپیوترهای ویندوزی |
+| 🤖 **اندروید ۵ به بالا** | [**DT-Connect.apk**](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.2.0/DT-Connect-2.2.0-android-universal.apk) | همه‌ی گوشی‌ها و تبلت‌های اندرویدی (یک فایل برای همه) |
+| 🍎 **مک** با تراشه‌ی Apple (M1 و جدیدتر) | [**mac-arm64.pkg**](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.2.0/DT-Connect-2.2.0-mac-arm64.pkg) | macOS 13 به بالا |
+| 🍎 **مک** اینتل | [mac-x64.pkg](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.2.0/DT-Connect-2.2.0-mac-x64.pkg) | macOS 13 به بالا |
 | 🐧 **لینوکس** | [نصب با یک دستور](#install) | توزیع، نسخه و پردازنده را خودش تشخیص می‌دهد |
-| 🐧 اوبونتو، دبیان، مینت، Pop!_OS | [amd64.deb](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.1.0/DT-Connect-2.1.0-linux-amd64.deb) · [arm64.deb](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.1.0/DT-Connect-2.1.0-linux-arm64.deb) | نصب دستی |
-| 🐧 فدورا، RHEL، Rocky، AlmaLinux، openSUSE | [x86_64.rpm](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.1.0/DT-Connect-2.1.0-linux-x86_64.rpm) · [aarch64.rpm](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.1.0/DT-Connect-2.1.0-linux-aarch64.rpm) | نصب دستی |
-| 🐧 آرچ، مانجارو، EndeavourOS | [x64.pacman](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.1.0/DT-Connect-2.1.0-linux-x64.pacman) · [aarch64.pacman](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.1.0/DT-Connect-2.1.0-linux-aarch64.pacman) | نصب دستی |
-| 🧩 **افزونه‌ی مرورگر** | [کروم، اج، بریو، اپرا](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.1.0/DT-Connect-Extension-chromium-2.1.0.zip) · [فایرفاکس](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.1.0/DT-Connect-Extension-firefox-2.1.0.zip) | [راهنمای نصب](#extension) |
+| 🐧 اوبونتو، دبیان، مینت، Pop!_OS | [amd64.deb](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.2.0/DT-Connect-2.2.0-linux-amd64.deb) · [arm64.deb](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.2.0/DT-Connect-2.2.0-linux-arm64.deb) | نصب دستی |
+| 🐧 فدورا، RHEL، Rocky، AlmaLinux، openSUSE | [x86_64.rpm](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.2.0/DT-Connect-2.2.0-linux-x86_64.rpm) · [aarch64.rpm](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.2.0/DT-Connect-2.2.0-linux-aarch64.rpm) | نصب دستی |
+| 🐧 آرچ، مانجارو، EndeavourOS | [x64.pacman](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.2.0/DT-Connect-2.2.0-linux-x64.pacman) · [aarch64.pacman](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.2.0/DT-Connect-2.2.0-linux-aarch64.pacman) | نصب دستی |
+| 🧩 **افزونه‌ی مرورگر** | [کروم، اج، بریو، اپرا](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.2.0/DT-Connect-Extension-chromium-2.2.0.zip) · [فایرفاکس](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.2.0/DT-Connect-Extension-firefox-2.2.0.zip) | [راهنمای نصب](#extension) |
 | 📱 **آیفون و آیپد** | — | فعلاً نسخه‌ی iOS نداریم: لینک اشتراک را در **Streisand** یا **Happ** وارد کنید. |
 
 **مک من کدام است؟** در منوی Apple گزینه‌ی **About This Mac** را بزنید: اگر جلوی Chip نوشته Apple M1 (یا M2، M3 و…)، فایل arm64 را بگیرید؛ اگر جلوی Processor نوشته Intel، فایل x64 را.
@@ -64,13 +64,13 @@ curl -fsSL https://github.com/DataCraft-Team/DT-Connect/releases/latest/download
 curl -fsSL https://github.com/DataCraft-Team/DT-Connect/releases/latest/download/install.sh | bash -s -- --uninstall
 
 # By hand. Ubuntu / Debian / Mint
-sudo apt install ./DT-Connect-2.1.0-linux-amd64.deb
+sudo apt install ./DT-Connect-2.2.0-linux-amd64.deb
 # Fedora   (RHEL, Rocky, AlmaLinux: sudo dnf install epel-release first)
-sudo dnf install ./DT-Connect-2.1.0-linux-x86_64.rpm
+sudo dnf install ./DT-Connect-2.2.0-linux-x86_64.rpm
 # openSUSE
-sudo zypper install --allow-unsigned-rpm ./DT-Connect-2.1.0-linux-x86_64.rpm
+sudo zypper install --allow-unsigned-rpm ./DT-Connect-2.2.0-linux-x86_64.rpm
 # Arch / Manjaro
-sudo pacman -U ./DT-Connect-2.1.0-linux-x64.pacman
+sudo pacman -U ./DT-Connect-2.2.0-linux-x64.pacman
 # macOS, for the OpenVPN protocol only (the command above does it when Homebrew is there)
 brew install openvpn
 ```
@@ -90,17 +90,22 @@ brew install openvpn
 <a id="extension"></a>
 ## 🧩 افزونه‌ی مرورگر
 
-از داخل مرورگر وصل و قطع شوید، لوکیشن عوض کنید و وضعیت را ببینید. محافظت‌های خود افزونه بدون اپ هم کار می‌کنند: جلوگیری از لو رفتن آدرس با WebRTC، بستن سایت‌های مخرب و ردیاب‌ها، و قفل سایت. **برای وصل شدن، اپ دی‌تی کانکت باید روی همان کامپیوتر نصب باشد؛** مرورگر به‌تنهایی نمی‌تواند این پروتکل‌ها را اجرا کند.
+افزونه دو جور وصل می‌شود و بالای آن یکی را انتخاب می‌کنید:
+
+- **فقط مرورگر:** بدون نصب اپ. با لینک اشتراک وارد شوید و دکمه‌ی اتصال را بزنید؛ فقط همین مرورگر از VPN رد می‌شود و بقیه‌ی کامپیوتر تغییری نمی‌کند. اگر اتصال قطع شود، مرورگر تا وصل شدن دوباره چیزی را بدون VPN باز نمی‌کند.
+- **کل کامپیوتر:** اپ دی‌تی کانکت را که روی همان کامپیوتر نصب است از داخل مرورگر وصل و قطع کنید و لوکیشن عوض کنید.
+
+محافظت‌های خود افزونه همیشه کار می‌کنند: جلوگیری از لو رفتن آدرس با WebRTC، بستن سایت‌های مخرب و ردیاب‌ها، و قفل سایت.
 
 **کروم، اج، بریو، اپرا، ویوالدی:** افزونه هنوز در فروشگاه‌ها نیست و دستی نصب می‌شود:
 
-1. [فایل افزونه](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.1.0/DT-Connect-Extension-chromium-2.1.0.zip) را دانلود و در پوشه‌ای باز کنید که پاکش نمی‌کنید.
+1. [فایل افزونه](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.2.0/DT-Connect-Extension-chromium-2.2.0.zip) را دانلود و در پوشه‌ای باز کنید که پاکش نمی‌کنید.
 2. در نوار آدرس بنویسید `chrome://extensions` (در اج `edge://extensions`) و **Developer mode** را روشن کنید.
 3. دکمه‌ی **Load unpacked** را بزنید و همان پوشه را انتخاب کنید.
 
-**فایرفاکس:** فایرفاکس معمولی فقط افزونه‌ای را برای همیشه نصب می‌کند که موزیلا امضا کرده باشد، و نسخه‌ی امضاشده هنوز آماده نیست. تا آن موقع فقط موقت نصب می‌شود و با بستن فایرفاکس از بین می‌رود: در نوار آدرس بنویسید `about:debugging#/runtime/this-firefox`، دکمه‌ی **Load Temporary Add-on** را بزنید و [فایل فایرفاکس](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.1.0/DT-Connect-Extension-firefox-2.1.0.zip) را انتخاب کنید.
+**فایرفاکس:** فایرفاکس معمولی فقط افزونه‌ای را برای همیشه نصب می‌کند که موزیلا امضا کرده باشد، و نسخه‌ی امضاشده هنوز آماده نیست. تا آن موقع فقط موقت نصب می‌شود و با بستن فایرفاکس از بین می‌رود: در نوار آدرس بنویسید `about:debugging#/runtime/this-firefox`، دکمه‌ی **Load Temporary Add-on** را بزنید و [فایل فایرفاکس](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.2.0/DT-Connect-Extension-firefox-2.2.0.zip) را انتخاب کنید.
 
-**وصل کردن افزونه به اپ:** اپ را باز نگه دارید و در افزونه دکمه‌ی اتصال به اپ را بزنید. یک عدد شش رقمی در هر دو جا دیده می‌شود؛ اگر یکی بودند در اپ اجازه بدهید.
+**برای «کل کامپیوتر»:** اپ را باز نگه دارید و در افزونه دکمه‌ی اتصال به اپ را بزنید. یک عدد شش رقمی در هر دو جا دیده می‌شود؛ اگر یکی بودند در اپ اجازه بدهید.
 
 
 <p align="center">
@@ -160,21 +165,21 @@ brew install openvpn
 ## ✅ دانلود امن
 
 - فقط از **همین صفحه** یا لینکی که ربات می‌فرستد دانلود کنید. فایلی که کسی در گروه یا کانال دیگری فرستاده ممکن است دستکاری شده باشد.
-- کنار هر نسخه فایل [SHA256SUMS.txt](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.1.0/SHA256SUMS.txt) هست. عددی که دستور زیر برای فایل شما می‌دهد باید با عدد همان فایل در SHA256SUMS.txt یکی باشد.
+- کنار هر نسخه فایل [SHA256SUMS.txt](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.2.0/SHA256SUMS.txt) هست. عددی که دستور زیر برای فایل شما می‌دهد باید با عدد همان فایل در SHA256SUMS.txt یکی باشد.
 - آدرس هیچ سروری داخل خود اپ نیست: سرورها، پروتکل‌ها و اطلاعیه‌ها فقط با لینک اشتراک خودتان می‌آیند.
 
 </div>
 
 ```powershell
 # Windows (PowerShell)
-Get-FileHash .\DT-Connect-Setup-2.1.0.exe -Algorithm SHA256
+Get-FileHash .\DT-Connect-Setup-2.2.0.exe -Algorithm SHA256
 ```
 
 ```bash
 # Linux
-sha256sum DT-Connect-2.1.0-linux-amd64.deb
+sha256sum DT-Connect-2.2.0-linux-amd64.deb
 # macOS
-shasum -a 256 DT-Connect-2.1.0-mac-arm64.pkg
+shasum -a 256 DT-Connect-2.2.0-mac-arm64.pkg
 ```
 
 <div dir="rtl">
@@ -205,26 +210,26 @@ After `bash -s --` it also takes `--check` (only say what was found), `--uninsta
 
 | System | Download |
 | --- | --- |
-| Windows 11, Windows 10 version 1809 or later (64-bit Intel or AMD) | [DT-Connect-Setup-2.1.0.exe](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.1.0/DT-Connect-Setup-2.1.0.exe) |
-| Android 5.0+ | [DT-Connect.apk](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.1.0/DT-Connect-2.1.0-android-universal.apk) (one file for every phone and tablet) |
-| macOS 13+ | the command above, or [Apple silicon](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.1.0/DT-Connect-2.1.0-mac-arm64.pkg) · [Intel](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.1.0/DT-Connect-2.1.0-mac-x64.pkg) |
-| Debian / Ubuntu | [amd64](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.1.0/DT-Connect-2.1.0-linux-amd64.deb) · [arm64](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.1.0/DT-Connect-2.1.0-linux-arm64.deb) |
-| Fedora / RHEL / openSUSE | [x86_64](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.1.0/DT-Connect-2.1.0-linux-x86_64.rpm) · [aarch64](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.1.0/DT-Connect-2.1.0-linux-aarch64.rpm) |
-| Arch / Manjaro | [x64](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.1.0/DT-Connect-2.1.0-linux-x64.pacman) · [aarch64](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.1.0/DT-Connect-2.1.0-linux-aarch64.pacman) |
-| Browser extension | [Chrome, Edge, Brave, Opera, Vivaldi](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.1.0/DT-Connect-Extension-chromium-2.1.0.zip) · [Firefox](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.1.0/DT-Connect-Extension-firefox-2.1.0.zip) |
+| Windows 11, Windows 10 version 1809 or later (64-bit Intel or AMD) | [DT-Connect-Setup-2.2.0.exe](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.2.0/DT-Connect-Setup-2.2.0.exe) |
+| Android 5.0+ | [DT-Connect.apk](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.2.0/DT-Connect-2.2.0-android-universal.apk) (one file for every phone and tablet) |
+| macOS 13+ | the command above, or [Apple silicon](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.2.0/DT-Connect-2.2.0-mac-arm64.pkg) · [Intel](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.2.0/DT-Connect-2.2.0-mac-x64.pkg) |
+| Debian / Ubuntu | [amd64](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.2.0/DT-Connect-2.2.0-linux-amd64.deb) · [arm64](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.2.0/DT-Connect-2.2.0-linux-arm64.deb) |
+| Fedora / RHEL / openSUSE | [x86_64](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.2.0/DT-Connect-2.2.0-linux-x86_64.rpm) · [aarch64](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.2.0/DT-Connect-2.2.0-linux-aarch64.rpm) |
+| Arch / Manjaro | [x64](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.2.0/DT-Connect-2.2.0-linux-x64.pacman) · [aarch64](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.2.0/DT-Connect-2.2.0-linux-aarch64.pacman) |
+| Browser extension | [Chrome, Edge, Brave, Opera, Vivaldi](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.2.0/DT-Connect-Extension-chromium-2.2.0.zip) · [Firefox](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.2.0/DT-Connect-Extension-firefox-2.2.0.zip) |
 | iPhone / iPad | Not available: use your subscription link in Streisand or Happ. |
 
 **Protection.** Once you have connected, the kill switch lets nothing leave the device without the VPN until you disconnect, except what you set to go directly yourself (Iranian sites, apps without VPN, the local network): when a connection drops, the internet stays closed while the app keeps trying to connect. Leak protection keeps your address, the names of the sites you open, IPv6 and WebRTC inside the VPN, and a leak test in the app checks it on your own device. Apps and sites you lock work only with the VPN. Known malware and phishing sites do not open while connected.
 
 If the computer was switched off while the internet was held and the app is not open, open DT Connect or restart the computer; in Windows with **Restart**, since **Shut down** is not always enough.
 
-**Browser extension.** It drives the DT Connect app on the same computer and adds protections of its own, which also work without the app: no address given away through WebRTC, malicious sites and trackers blocked, sites that open only with the VPN. It is not in the stores yet:
+**Browser extension.** It connects in one of two ways. **This browser**: sign in with your subscription link and connect, without the app; only the browser goes through the VPN, and it opens nothing without it when the connection drops. **Whole computer**: it drives the DT Connect app on the same computer. Its own protections work either way: no address given away through WebRTC, malicious sites and trackers blocked, sites that open only with the VPN. It is not in the stores yet:
 
 - *Chrome, Edge, Brave, Opera, Vivaldi*: unzip it into a folder you keep, open `chrome://extensions`, turn on **Developer mode**, press **Load unpacked** and choose the folder.
 - *Firefox*: a normal Firefox keeps only extensions signed by Mozilla, and a signed one is not available yet. Until then it can be loaded for one session: `about:debugging#/runtime/this-firefox`, **Load Temporary Add-on**, and the zip file.
 
-Then, with the app open, press connect in the extension, and allow it in the app when both show the same six digits.
+For **Whole computer**, with the app open, press connect in the extension, and allow it in the app when both show the same six digits.
 
-Checksums: [SHA256SUMS.txt](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.1.0/SHA256SUMS.txt) · Older versions: [Releases](https://github.com/DataCraft-Team/DT-Connect/releases) · Open-source components: [THIRD-PARTY.md](THIRD-PARTY.md)
+Checksums: [SHA256SUMS.txt](https://github.com/DataCraft-Team/DT-Connect/releases/download/v2.2.0/SHA256SUMS.txt) · Older versions: [Releases](https://github.com/DataCraft-Team/DT-Connect/releases) · Open-source components: [THIRD-PARTY.md](THIRD-PARTY.md)
 
 <p align="center"><sub>© DataCraft</sub></p>
